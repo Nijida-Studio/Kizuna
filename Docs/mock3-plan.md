@@ -27,14 +27,4 @@ Repository selection:
 ```text
 kizuna repo set Nijida-Studio/Kizuna
 kizuna repo current
-cat > Docs/README.md <<'EOF'
-# Documentation
-
-This directory contains the public project documentation.
-
-## Files
-
-- PROJECT_MEMORY.md
-- ROADMAP.md
-- mock2.md
-- mock3-plan.md
+```
